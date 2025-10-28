@@ -25,7 +25,7 @@ pub fn build(b: *std.Build) void {
     const test_step = b.step("test", "Run tests");
     test_step.dependOn(&run_mod_tests.step);
 
-    const lib_check = b.addLibrary(.{ .name = "aoc", .root_module = mod });
+    const lib_check = b.addLibrary(.{ .name = "anzi", .root_module = mod });
     const check = b.step("check", "Check if it compiles");
     check.dependOn(&lib_check.step);
 }
